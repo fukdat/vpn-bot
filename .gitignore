@@ -1,0 +1,21 @@
+# Secrets — never commit
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+.claude/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Large binaries (tunnels etc.) — download yourself, don't commit
+*.exe
